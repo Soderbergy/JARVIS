@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jarvis runtime data (tokens, caches, manifest, reminders)
+data/
+*.log
+
+# Whisper / model caches
+*.bin
+*.pt
+
+# OS
+Thumbs.db
+desktop.ini

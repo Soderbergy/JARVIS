@@ -1,0 +1,37 @@
+# --- Core AI brain ---
+anthropic>=0.42
+
+# --- Wake word ("Hey Jarvis") — free, offline, no account ---
+openwakeword>=0.6
+
+# --- Optional alt wake-word engine (Picovoice; needs a free AccessKey) ---
+pvporcupine>=3.0
+pvrecorder>=1.2
+
+# --- Speech to text (local, offline) ---
+faster-whisper>=1.0
+
+# --- Text to speech ---
+elevenlabs>=1.7
+
+# --- Audio I/O ---
+sounddevice>=0.4
+numpy>=1.26
+
+# --- Config / secrets ---
+python-dotenv>=1.0
+PyYAML>=6.0
+
+# --- HTTP (web tools + Bungie/Destiny) ---
+requests>=2.31
+ddgs>=6.0            # DuckDuckGo search for the web_search tool
+cryptography>=42.0   # self-signed cert for the local Bungie OAuth redirect
+
+# --- Discord voice output (Phase 2.5) ---
+py-cord[voice]>=2.6
+PyNaCl>=1.5
+
+# --- Windows system control (Phase 2) ---
+pycaw>=20240210      # volume
+comtypes>=1.4        # pycaw dependency
+mss>=9.0             # screenshots
